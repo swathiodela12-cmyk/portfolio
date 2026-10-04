@@ -88,12 +88,13 @@ export const skillGroups = [
 
 // Projects — add a `link` and/or `github` for each once you have them deployed/pushed.
 export const projects = [
+  
   {
-    title: "Smart Kitchen Waste Monitor",
+    title: "Desidukaan-platform",
     description:
-      "Predicts daily food waste using historical sales data, weather conditions, and local events, helping kitchens plan quantities more accurately and cut down avoidable waste.",
-    tags: ["Python", "Machine Learning", "Pandas", "Data Analysis"],
-    github: "https://github.com/swathiodela12-cmyk/Smart-food-wastage", 
+      "DesiDukaan is a full-stack local grocery and quick-commerce platform connecting customers with nearby vendors and delivery partners for a seamless shopping and delivery experience.",
+    tags: ["React Native", "Expo", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Redis", "JWT Authentication", "Socket.IO"],
+    github: "", 
     link: "", 
   },
   {
@@ -104,11 +105,20 @@ export const projects = [
     github: "https://github.com/swathiodela12-cmyk/college-portal",
     link: "",
   },
+
+  {
+    title: "Smart Kitchen Waste Monitor",
+    description:
+      "Predicts daily food waste using historical sales data, weather conditions, and local events, helping kitchens plan quantities more accurately and cut down avoidable waste.",
+    tags: ["Python", "Machine Learning", "Pandas", "Data Analysis"],
+    github: "https://github.com/swathiodela12-cmyk/Smart-food-wastage", 
+    link: "", 
+  },
   {
     title: "AI Resume Analyzer",
     description:
       "Analyzes the keywords in a resume against a target job description, and identifies important job-related keywords that are missing — helping candidates tailor their resumes.",
-    tags: ["Python", "NLP", "Flask"],
+    tags: ["Python", "HTML/CSS/JS", "FastAPI + Uvicorn"],
     github: "https://github.com/swathiodela12-cmyk/Ai-recruiter",
     link: "https://ai-recruiter-70ix.onrender.com",
   },
@@ -116,7 +126,7 @@ export const projects = [
     title: "Road Accident Analysis",
     description:
       "A system designed to analyze road accident data and identify patterns, contributing to improved safety measures and policy decisions.",
-    tags: ["Python", "IoT/Systems", "Data Analysis"],
+    tags: ["Python", "Data Analysis", "Pandas", "Matplotlib", "Seaborn"],
     github: "https://github.com/swathiodela12-cmyk/Road-Accident-Analysis",
     link: "",
   },
@@ -124,7 +134,7 @@ export const projects = [
     title: "Data Cleaning & Visualization Dashboard",
     description:
       "An interactive dashboard for cleaning messy datasets and visualizing trends, built with Pandas for processing and Matplotlib/Seaborn for charts, all wrapped in a Streamlit interface.",
-    tags: ["Streamlit", "Pandas", "Matplotlib", "Seaborn"],
+    tags: [" Python","Pandas","Plotly"],
     github: "https://github.com/swathiodela12-cmyk/Population-Visualization",
     link: "",
   },
@@ -165,17 +175,25 @@ export const experience = [
 // Achievements — short highlight cards.
 export const achievements = [
   {
-    title: "4th Prize — Hackathon",
+    title: "Hackstrom — Hackathon",
     description: "Secured 4th prize for a working prototype built and presented within a tight hackathon timeline.",
   },
    {
     title: "Flipkart — Hackathon",
-    description: "Participated in grid 9.0 and predicted the accuracy of 97% for the traffic related problems.",
+    description: "Developed a data-driven solution for traffic-related problems and achieved 97% prediction accuracy during the challenge.",
   },
   {
     title: "IEEE Volunteer",
     description: "volunteer contributing to IEEE student-branch technical events and activities.",
   },
+  {
+    title: "Infosys Springboard Pragati",
+    description: "Selected for the Infosys Springboard Pragati — completed a 12-week professional development journey focused on technical skills, employability, and career growth."
+  },
+  {
+    title: "Academic Excellence",
+    description: "Recognized as a College Topper with an exceptional 9.9 CGPA through consistent academic performance."
+  }
 ];
 
 // Education timeline.

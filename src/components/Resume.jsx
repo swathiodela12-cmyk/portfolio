@@ -25,13 +25,7 @@ export default function Resume() {
             >
               <ExternalLink size={16} /> Open Full Resume
             </a>
-            <a
-              href={personalInfo.resumeUrl}
-              download="Swathi_Odela_Resume.pdf"
-              className="btn btn-outline"
-            >
-              <Download size={16} /> Download PDF
-            </a>
+            
           </div>
 
           <object
