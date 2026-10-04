@@ -23,7 +23,7 @@ export const personalInfo = {
 
   // 📄 ADD YOUR RESUME:
   // Put your resume PDF in the `public/` folder as "resume.pdf" and the button will work automatically.
-  resumeUrl: "",
+  resumeUrl: "/resume.pdf",
 };
 
 export const about = {
@@ -44,11 +44,11 @@ export const skillGroups = [
   {
     category: "Languages & Data",
     skills: [
-      { name: "Python", level: 95 },
+      { name: "Python", level: 85 },
       { name: "SQL", level: 85 },
       { name: "C", level: 85 },
-      { name: "Java", level: 95 },
-      { name: "DSA", level: 80 },
+      { name: "Java", level: 85 },
+      { name: "DSA", level: 65 },
     ],
   },
   {
@@ -70,7 +70,7 @@ export const skillGroups = [
       { name: "Flask", level: 75 },
       { name: "React", level: 65 },
       { name: "Node.js", level: 80 },
-      { name: "MongoDB", level: 50 },
+      { name: "MongoDB & PostgreSQL", level: 70 },
       { name: "Express.js", level: 55 },
     ],
   },
@@ -81,6 +81,7 @@ export const skillGroups = [
       { name: "VS Code", level: 85 },
       { name: "Jupyter Notebook", level: 90 },
       { name: "Google Colab", level: 75 },
+      { name: "Claude & Lovable", level: 80}
     ],
   },
 ];
@@ -92,15 +93,15 @@ export const projects = [
     description:
       "Predicts daily food waste using historical sales data, weather conditions, and local events, helping kitchens plan quantities more accurately and cut down avoidable waste.",
     tags: ["Python", "Machine Learning", "Pandas", "Data Analysis"],
-    github: "", 
+    github: "https://github.com/swathiodela12-cmyk/Smart-food-wastage", 
     link: "", 
   },
   {
-    title: "Road Accident Analysis",
+    title: "College Management System",
     description:
-      "A system designed to analyze road accident data and identify patterns, contributing to improved safety measures and policy decisions.",
-    tags: ["Python", "IoT/Systems", "Data Analysis"],
-    github: "https://github.com/swathiodela12-cmyk/Road-Accident-Analysis",
+      "A platform for managing student records, attendance, academics, achievements, internships, placements, campus events, and communications — with role-baseddashboards for Super Admins, Admins, Faculty, and Students",
+    tags: ["React 18 "," TypeScript"," Tailwind CSS"," Node.js","PostgreSQL + Prisma · JWT auth"],
+    github: "https://github.com/swathiodela12-cmyk/college-portal",
     link: "",
   },
   {
@@ -110,6 +111,14 @@ export const projects = [
     tags: ["Python", "NLP", "Flask"],
     github: "https://github.com/swathiodela12-cmyk/Ai-recruiter",
     link: "https://ai-recruiter-70ix.onrender.com",
+  },
+  {
+    title: "Road Accident Analysis",
+    description:
+      "A system designed to analyze road accident data and identify patterns, contributing to improved safety measures and policy decisions.",
+    tags: ["Python", "IoT/Systems", "Data Analysis"],
+    github: "https://github.com/swathiodela12-cmyk/Road-Accident-Analysis",
+    link: "",
   },
   {
     title: "Data Cleaning & Visualization Dashboard",
@@ -124,6 +133,13 @@ export const projects = [
 // Experience & internships — shown in the timeline.
 export const experience = [
    {
+    role: "Founder",
+    org: "RepairMithra",
+    period: "2026-present", 
+    description:
+      "RepairMithra is an innovative, India-based digital platform designed to make finding and accessing reliable repair, maintenance, and home services easier. We connect customers with skilled professionals through a convenient and efficient platform, helping customers find the right service at the right time while saving time and effort. Our goal is to create a trusted service network that delivers dependable solutions to customers while enabling service professionals to strengthen their presence, reach new customers, and grow their businesses. With a strong focus on technology, trust, and convenience, RepairMithra is creating a smarter ecosystem for everyday service needs across India. Visit RepairMithra.com, follow us, and connect with us as we redefine the way people discover and experience essential services.",
+  },
+  {
     role: "Web Developer Intern",
     org: "ADORE(SIMTRAK)",
     period: "2026-present", 
@@ -152,9 +168,13 @@ export const achievements = [
     title: "4th Prize — Hackathon",
     description: "Secured 4th prize for a working prototype built and presented within a tight hackathon timeline.",
   },
+   {
+    title: "Flipkart — Hackathon",
+    description: "Participated in grid 9.0 and predicted the accuracy of 97% for the traffic related problems.",
+  },
   {
     title: "IEEE Volunteer",
-    description: "Active volunteer contributing to IEEE student-branch technical events and activities.",
+    description: "volunteer contributing to IEEE student-branch technical events and activities.",
   },
 ];
 

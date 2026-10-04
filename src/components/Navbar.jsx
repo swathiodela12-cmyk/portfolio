@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Sun, Moon, Menu, X } from "lucide-react";
 import { useTheme } from "../hooks/useTheme.jsx";
-import { personalInfo } from "../data/portfolioData.js";
 
 const links = [
   { href: "#about", label: "About" },
@@ -48,7 +47,7 @@ export default function Navbar() {
           >
             {theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
-          <a href={personalInfo.resumeUrl} className="btn btn-primary" target="_blank" rel="noreferrer">
+          <a href="#resume" className="btn btn-primary" onClick={() => setMenuOpen(false)}>
             Resume
           </a>
           <button

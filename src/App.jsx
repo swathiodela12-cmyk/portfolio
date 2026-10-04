@@ -6,6 +6,7 @@ import Projects from "./components/Projects.jsx";
 import Experience from "./components/Experience.jsx";
 import Achievements from "./components/Achievements.jsx";
 import Education from "./components/Education.jsx";
+import Resume from "./components/Resume.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
 
@@ -21,6 +22,7 @@ export default function App() {
         <Experience />
         <Achievements />
         <Education />
+        <Resume />
         <Contact />
       </main>
       <Footer />
